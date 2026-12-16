@@ -792,7 +792,7 @@ export const blogPosts: BlogPostData[] = [
       linkedIn: 'https://linkedin.com'
     },
     excerpt: 'Compara DKV y ASISA con Sanitas y Adeslas por perfil, precio, copagos, carencias y cuadro médico. Descubre qué revisar antes de pedir presupuesto.',
-    featuredImage: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?q=80&w=800&auto=format&fit=crop',
+    featuredImage: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=800&auto=format&fit=crop',
     lang: 'es',
     sections: [
       {
@@ -1156,7 +1156,7 @@ export const blogPosts: BlogPostData[] = [
       linkedIn: 'https://linkedin.com'
     },
     excerpt: 'Tarifas oficiales 2026 de seguros médicos para visado de estudiante en España: ASISA desde 38€/mes y Sanitas desde 45€/mes sin copagos ni carencias.',
-    featuredImage: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=800&auto=format&fit=crop',
+    featuredImage: 'https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=800&auto=format&fit=crop',
     lang: 'es',
 
     sections: [
@@ -4409,6 +4409,450 @@ export const blogPosts: BlogPostData[] = [
           '<strong>How do I send the cancellation notice to my current insurer?</strong>: Use a delivery method accepted by your insurer that provides proof and send it before the deadline. VitaBlue can provide a cancellation-letter template.',
           '<strong>When does the new health policy start?</strong>: The start date is agreed with the new insurer. Coordinate it with the end of your existing cover, and confirm acceptance and any waiting-period waiver in writing.'
         ]
+      }
+    ]
+  },
+  {
+    slug: 'estudiante-espana-2027-calendario-visado-seguro',
+    alternateSlug: 'student-in-spain-2027-visa-insurance-timeline',
+    title: 'Estudiar en España en 2027: calendario para preparar visado y seguro',
+    category: 'visados',
+    categoryLabel: 'Visados y Residencia',
+    readTime: '6 min de lectura',
+    date: '10 Diciembre 2026',
+    publishDate: '2026-12-10',
+    author: {
+      name: 'Lucía Delgado',
+      role: 'Especialista en Seguros de Salud y Visados',
+      avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=150&auto=format&fit=crop',
+      verified: true,
+      linkedIn: 'https://linkedin.com'
+    },
+    excerpt: 'Organiza con tiempo tu admisión, cita consular y seguro médico para estudiar en España en 2027. Los plazos dependen del programa y del consulado competente.',
+    featuredImage: 'https://images.unsplash.com/photo-1523580494863-6f3031224c94?q=80&w=800&auto=format&fit=crop',
+    lang: 'es',
+    sections: [
+      {
+        type: 'paragraph',
+        text: 'Si empiezas tus estudios en España en 2027, diciembre puede ser un buen momento para revisar los pasos pendientes, especialmente si tu programa comienza en febrero. Si todavía no has solicitado el visado, consulta hoy mismo con el consulado competente: algunas oficinas recomiendan presentar la solicitud al menos dos meses antes. No existe un calendario único para todos; las fechas y documentos pueden cambiar según el centro, tu nacionalidad y el consulado.'
+      },
+      {
+        type: 'heading-2',
+        text: 'Organiza el proceso desde la fecha de inicio de tus estudios'
+      },
+      {
+        type: 'list',
+        items: [
+          '<strong>Confirma tu admisión</strong>: pide al centro una carta con el programa, las fechas exactas y cualquier justificante de matrícula o pago que te soliciten.',
+          '<strong>Identifica el consulado competente</strong>: consulta su lista vigente de documentos, cómo pedir cita y los tiempos estimados. Algunas oficinas recomiendan presentar la solicitud con al menos dos meses de antelación; comprueba la instrucción aplicable a tu caso.',
+          '<strong>Revisa el seguro antes de contratarlo</strong>: confirma que la póliza y el certificado cumplen los requisitos publicados por ese consulado y que las fechas cubren el periodo exigido.',
+          '<strong>Deja margen para imprevistos</strong>: una cita disponible, una traducción o un documento pendiente puede cambiar el calendario. Evita basar decisiones importantes en plazos de otros solicitantes.'
+        ]
+      },
+      {
+        type: 'paragraph',
+        text: 'Por ejemplo, el <a href="https://www.exteriores.gob.es/Consulados/sanfrancisco/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx" class="text-primary hover:underline font-bold">Consulado de España en San Francisco</a> recomienda solicitar el visado al menos dos meses antes del inicio de los estudios. Es una orientación de esa oficina, no una garantía de resolución ni un plazo universal. Consulta siempre la web del consulado que corresponda a tu residencia.'
+      },
+      {
+        type: 'callout',
+        text: '<strong>Importante:</strong> no compres billetes no reembolsables ni fijes fechas de cobertura basándote únicamente en una fecha estimada. Comprueba las instrucciones oficiales y las condiciones escritas de la póliza.'
+      },
+      {
+        type: 'cta-wizard',
+        ctaBadge: 'Estudiantes 2027',
+        ctaTitle: '¿Estás comparando seguros para estudiar en España?',
+        ctaDescription: 'Revisa opciones y confirma sus condiciones antes de elegir una póliza para tu solicitud.',
+        ctaButtonText: 'Comparar seguros para estudiantes',
+        ctaLink: '/productos/seguros-salud/seguro-medico-estudiantes/'
+      }
+    ]
+  },
+  {
+    slug: 'student-in-spain-2027-visa-insurance-timeline',
+    alternateSlug: 'estudiante-espana-2027-calendario-visado-seguro',
+    title: 'Study in Spain in 2027: a timeline for your visa and health insurance',
+    category: 'visados',
+    categoryLabel: 'Visas & Residency',
+    readTime: '2 min read',
+    date: '10 December 2026',
+    publishDate: '2026-12-10',
+    author: {
+      name: 'Lucía Delgado',
+      role: 'Health Insurance & Visa Specialist',
+      avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=150&auto=format&fit=crop',
+      verified: true,
+      linkedIn: 'https://linkedin.com'
+    },
+    excerpt: 'Plan your admission, consular appointment and health insurance for studying in Spain in 2027. Requirements and timelines depend on your program and consulate.',
+    featuredImage: 'https://images.unsplash.com/photo-1523580494863-6f3031224c94?q=80&w=800&auto=format&fit=crop',
+    lang: 'en',
+    sections: [
+      {
+        type: 'paragraph',
+        text: 'If you are starting a course in Spain in 2027, December is a useful time to review what is still pending, especially if your program begins in February. If you have not applied for your visa yet, check with your responsible consulate today: some offices recommend applying at least two months in advance. There is no single timeline for everyone; dates and documents can vary by school, nationality and consulate.'
+      },
+      {
+        type: 'heading-2',
+        text: 'Work backwards from your course start date'
+      },
+      {
+        type: 'list',
+        items: [
+          '<strong>Confirm your admission</strong>: ask your school for a letter showing the program and exact dates, plus any enrollment or payment evidence required.',
+          '<strong>Find your responsible consulate</strong>: check its current document list, appointment process and estimated processing time. Some offices recommend applying at least two months before studies begin; verify the instruction that applies to you.',
+          '<strong>Check insurance before buying</strong>: confirm that the policy and certificate match that consulate’s published requirements and cover the required dates.',
+          '<strong>Build in time for delays</strong>: appointment availability, translations or missing paperwork can affect your schedule. Do not rely on another applicant’s timeline.'
+        ]
+      },
+      {
+        type: 'paragraph',
+        text: 'For example, the <a href="https://www.exteriores.gob.es/Consulados/sanfrancisco/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx" class="text-primary hover:underline font-bold">Consulate General of Spain in San Francisco</a> recommends applying at least two months before studies start. This is that office’s guidance, not a guarantee of a decision or a universal deadline. Always check the consulate responsible for your place of residence.'
+      },
+      {
+        type: 'callout',
+        text: '<strong>Important:</strong> do not buy non-refundable flights or choose insurance dates based only on an estimate. Check official instructions and the policy’s written terms.'
+      },
+      {
+        type: 'cta-wizard',
+        ctaBadge: 'Students 2027',
+        ctaTitle: 'Comparing health insurance for study in Spain?',
+        ctaDescription: 'Review available options and confirm their terms before choosing a policy for your application.',
+        ctaButtonText: 'Compare student insurance',
+        ctaLink: '/en/health-insurance-student-visa-spain/'
+      }
+    ]
+  },
+  {
+    slug: 'checklist-seguro-medico-visado-estudiante-2027',
+    alternateSlug: 'student-visa-spain-health-insurance-checklist-2027',
+    title: 'Seguro médico para el visado de estudiante 2027: checklist antes de contratar',
+    category: 'visados',
+    categoryLabel: 'Visados y Residencia',
+    readTime: '2 min de lectura',
+    date: '14 Diciembre 2026',
+    publishDate: '2026-12-14',
+    author: {
+      name: 'Lucía Delgado',
+      role: 'Especialista en Seguros de Salud y Visados',
+      avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=150&auto=format&fit=crop',
+      verified: true,
+      linkedIn: 'https://linkedin.com'
+    },
+    excerpt: 'Comprueba la aseguradora, coberturas, límites y fechas de tu póliza antes de solicitar un visado de estudios para España. Los requisitos pueden variar por consulado.',
+    featuredImage: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=800&auto=format&fit=crop',
+    lang: 'es',
+    sections: [
+      {
+        type: 'paragraph',
+        text: 'No des por hecho que cualquier seguro de viaje sirve para una estancia de estudios. Antes de pagar, compara la póliza con las instrucciones vigentes del consulado que tramitará tu solicitud y pide a la aseguradora un certificado donde se entiendan claramente las condiciones.'
+      },
+      {
+        type: 'heading-2',
+        text: 'Cinco puntos que conviene verificar'
+      },
+      {
+        type: 'list',
+        items: [
+          '<strong>Entidad aseguradora</strong>: comprueba si el consulado pide que la compañía esté autorizada para operar en España.',
+          '<strong>Tipo de cobertura</strong>: revisa si solicita seguro médico y qué asistencia debe incluir; no asumas que una tarjeta sanitaria o un seguro de viaje cumplen ese requisito.',
+          '<strong>Copagos, franquicias y límites</strong>: busca estas condiciones en el certificado y en las condiciones particulares, no solo en el resumen comercial.',
+          '<strong>Fechas de vigencia</strong>: verifica que la cobertura abarque todo el periodo exigido por tu consulado, incluidas las fechas adicionales que pueda indicar.',
+          '<strong>Documento justificativo</strong>: confirma que el certificado identifica al asegurado, la compañía, el periodo y las coberturas solicitadas.'
+        ]
+      },
+      {
+        type: 'paragraph',
+        text: 'Como ejemplo, el <a href="https://www.exteriores.gob.es/Consulados/boston/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx" class="text-primary hover:underline font-bold">Consulado de España en Boston</a> publica requisitos específicos sobre aseguradora, cobertura y ausencia de copagos, carencias o límites para su demarcación. No extrapoles automáticamente esas condiciones a otro consulado: las instrucciones y documentos pueden diferir.'
+      },
+      {
+        type: 'callout',
+        text: 'Si una cláusula no está clara, solicita una respuesta escrita a la aseguradora y consulta la web oficial del consulado antes de presentar la solicitud.'
+      },
+      {
+        type: 'cta-wizard',
+        ctaBadge: 'Checklist de visado',
+        ctaTitle: 'Compara opciones con las condiciones a la vista',
+        ctaDescription: 'Revisa coberturas y fechas con calma; confirma la adecuación de la póliza con tu consulado.',
+        ctaButtonText: 'Ver seguros para estudiantes',
+        ctaLink: '/productos/seguros-salud/seguro-medico-estudiantes/'
+      }
+    ]
+  },
+  {
+    slug: 'student-visa-spain-health-insurance-checklist-2027',
+    alternateSlug: 'checklist-seguro-medico-visado-estudiante-2027',
+    title: 'Spain student visa health insurance 2027: a checklist before you buy',
+    category: 'visados',
+    categoryLabel: 'Visas & Residency',
+    readTime: '2 min read',
+    date: '14 December 2026',
+    publishDate: '2026-12-14',
+    author: {
+      name: 'Lucía Delgado',
+      role: 'Health Insurance & Visa Specialist',
+      avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=150&auto=format&fit=crop',
+      verified: true,
+      linkedIn: 'https://linkedin.com'
+    },
+    excerpt: 'Check the insurer, benefits, limits and policy dates before applying for a Spanish study visa. Requirements can vary by consulate.',
+    featuredImage: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=800&auto=format&fit=crop',
+    lang: 'en',
+    sections: [
+      {
+        type: 'paragraph',
+        text: 'Do not assume that every travel insurance policy meets the requirements for a study stay. Before paying, compare the policy with the current instructions of the consulate handling your application and ask the insurer for a certificate that clearly states the terms.'
+      },
+      {
+        type: 'heading-2',
+        text: 'Five things to verify'
+      },
+      {
+        type: 'list',
+        items: [
+          '<strong>The insurer</strong>: check whether the consulate requires the company to be authorized to operate in Spain.',
+          '<strong>Type of cover</strong>: review whether it asks for health insurance and what services must be covered; do not assume a travel policy or health card qualifies.',
+          '<strong>Copayments, deductibles and limits</strong>: check the certificate and policy terms, not just the sales summary.',
+          '<strong>Effective dates</strong>: confirm that the policy covers the full period required by your consulate, including any additional dates it specifies.',
+          '<strong>Proof of cover</strong>: make sure the certificate identifies the insured person, insurer, coverage period and required benefits.'
+        ]
+      },
+      {
+        type: 'paragraph',
+        text: 'For example, the <a href="https://www.exteriores.gob.es/Consulados/boston/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx" class="text-primary hover:underline font-bold">Consulate General of Spain in Boston</a> publishes specific requirements about the insurer, coverage and the absence of copayments, waiting periods or limits for its jurisdiction. Do not automatically apply those conditions to another consulate: instructions and documents may differ.'
+      },
+      {
+        type: 'callout',
+        text: 'If a clause is unclear, request written clarification from the insurer and check the official consulate website before submitting your application.'
+      },
+      {
+        type: 'cta-wizard',
+        ctaBadge: 'Visa checklist',
+        ctaTitle: 'Compare options with the terms in front of you',
+        ctaDescription: 'Review benefits and dates carefully, then confirm the policy meets your consulate’s instructions.',
+        ctaButtonText: 'View student insurance',
+        ctaLink: '/en/health-insurance-student-visa-spain/'
+      }
+    ]
+  },
+  {
+    slug: 'fechas-cobertura-seguro-estudiante-espana-2027',
+    alternateSlug: 'spain-student-health-insurance-dates-2027',
+    title: 'Seguro de estudiante en España: cómo elegir las fechas de cobertura',
+    category: 'visados',
+    categoryLabel: 'Visados y Residencia',
+    readTime: '2 min de lectura',
+    date: '21 Diciembre 2026',
+    publishDate: '2026-12-21',
+    author: {
+      name: 'Lucía Delgado',
+      role: 'Especialista en Seguros de Salud y Visados',
+      avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=150&auto=format&fit=crop',
+      verified: true,
+      linkedIn: 'https://linkedin.com'
+    },
+    excerpt: 'Alinea las fechas de tu carta de admisión, visado y seguro médico. Comprueba la regla consular aplicable antes de fijar el inicio y fin de la póliza.',
+    featuredImage: 'https://images.unsplash.com/photo-1506784983877-45594efa4cbe?q=80&w=800&auto=format&fit=crop',
+    lang: 'es',
+    sections: [
+      {
+        type: 'paragraph',
+        text: 'La fecha de inicio del curso, la vigencia del visado y el periodo de la póliza no siempre coinciden. Antes de contratar, pon las tres fechas en el mismo calendario y comprueba qué periodo exige tu consulado; una cobertura que empieza demasiado tarde o termina antes de lo requerido puede dejar dudas en el expediente.'
+      },
+      {
+        type: 'heading-2',
+        text: 'Qué fechas confirmar antes de emitir la póliza'
+      },
+      {
+        type: 'list',
+        items: [
+          '<strong>Fechas oficiales del programa</strong>: utiliza las que aparecen en la carta de admisión del centro español.',
+          '<strong>Periodo que tendrá el visado</strong>: la oficina consular puede aplicar fechas anteriores y posteriores a las clases. El Consulado de San Francisco, por ejemplo, publica un mes antes del inicio y 15 días después de finalizar los estudios.',
+          '<strong>Periodo exigido para el seguro</strong>: confirma si debe cubrir esas fechas adicionales y si existen condiciones para programas de distinta duración.',
+          '<strong>Fecha de llegada prevista</strong>: no la uses como sustituto de las reglas consulares; consulta también cuándo puede comenzar la cobertura y cómo se solicita un cambio.'
+        ]
+      },
+      {
+        type: 'paragraph',
+        text: 'Las instrucciones pueden actualizarse y variar entre demarcaciones. Revisa la página oficial del <a href="https://www.exteriores.gob.es/Consulados/sanfrancisco/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx" class="text-primary hover:underline font-bold">Consulado de España en San Francisco</a> como ejemplo de cómo se describen las fechas y confirma siempre la versión vigente para tu solicitud.'
+      },
+      {
+        type: 'callout',
+        text: 'Pide a la aseguradora confirmación por escrito de la fecha de efecto, la duración contratada y el procedimiento para corregirlas si cambia tu calendario.'
+      },
+      {
+        type: 'cta-wizard',
+        ctaBadge: 'Fechas de cobertura',
+        ctaTitle: '¿Ya conoces el periodo que debes cubrir?',
+        ctaDescription: 'Compara las opciones disponibles y revisa sus fechas y condiciones antes de contratar.',
+        ctaButtonText: 'Comparar opciones',
+        ctaLink: '/productos/seguros-salud/seguro-medico-estudiantes/'
+      }
+    ]
+  },
+  {
+    slug: 'spain-student-health-insurance-dates-2027',
+    alternateSlug: 'fechas-cobertura-seguro-estudiante-espana-2027',
+    title: 'Spain student health insurance: how to choose your coverage dates',
+    category: 'visados',
+    categoryLabel: 'Visas & Residency',
+    readTime: '2 min read',
+    date: '21 December 2026',
+    publishDate: '2026-12-21',
+    author: {
+      name: 'Lucía Delgado',
+      role: 'Health Insurance & Visa Specialist',
+      avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=150&auto=format&fit=crop',
+      verified: true,
+      linkedIn: 'https://linkedin.com'
+    },
+    excerpt: 'Align your admission letter, visa and health insurance dates. Check the consular rule that applies before choosing the policy start and end dates.',
+    featuredImage: 'https://images.unsplash.com/photo-1506784983877-45594efa4cbe?q=80&w=800&auto=format&fit=crop',
+    lang: 'en',
+    sections: [
+      {
+        type: 'paragraph',
+        text: 'Your course start date, visa validity and policy period may not be the same. Before buying, put all three on one calendar and check the period required by your consulate. Cover that starts too late or ends before the required date may raise questions about your application.'
+      },
+      {
+        type: 'heading-2',
+        text: 'Dates to confirm before your policy is issued'
+      },
+      {
+        type: 'list',
+        items: [
+          '<strong>Official program dates</strong>: use the dates shown in your Spanish school’s admission letter.',
+          '<strong>Visa validity period</strong>: the consulate may apply dates before and after classes. For example, the Consulate in San Francisco publishes a period starting one month before studies and ending 15 days after they finish.',
+          '<strong>Insurance period required</strong>: confirm whether those additional dates must be covered and whether program length changes the conditions.',
+          '<strong>Expected arrival date</strong>: do not use it as a substitute for consular rules; also ask when cover can start and how to request a date change.'
+        ]
+      },
+      {
+        type: 'paragraph',
+        text: 'Instructions can change and may differ between consular jurisdictions. The <a href="https://www.exteriores.gob.es/Consulados/sanfrancisco/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx" class="text-primary hover:underline font-bold">Consulate General of Spain in San Francisco</a> is one example of how dates are explained. Always check the current guidance for your own application.'
+      },
+      {
+        type: 'callout',
+        text: 'Ask the insurer to confirm in writing the policy effective date, coverage duration and process for correcting dates if your schedule changes.'
+      },
+      {
+        type: 'cta-wizard',
+        ctaBadge: 'Coverage dates',
+        ctaTitle: 'Do you know the period you need to cover?',
+        ctaDescription: 'Compare available options and check their dates and terms before buying.',
+        ctaButtonText: 'Compare options',
+        ctaLink: '/en/health-insurance-student-visa-spain/'
+      }
+    ]
+  },
+  {
+    slug: 'checklist-llegada-estudiante-espana-2027',
+    alternateSlug: 'arriving-in-spain-student-health-checklist-2027',
+    title: 'Llegas a España para estudiar en 2027: checklist de salud y seguro',
+    category: 'salud',
+    categoryLabel: 'Consejos de Salud',
+    readTime: '2 min de lectura',
+    date: '28 Diciembre 2026',
+    publishDate: '2026-12-28',
+    author: {
+      name: 'Lucía Delgado',
+      role: 'Especialista en Seguros de Salud y Visados',
+      avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=150&auto=format&fit=crop',
+      verified: true,
+      linkedIn: 'https://linkedin.com'
+    },
+    excerpt: 'Prepara tus documentos médicos, datos de la póliza y contactos antes de viajar a España para comenzar tus estudios en 2027.',
+    featuredImage: 'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=800&auto=format&fit=crop',
+    lang: 'es',
+    sections: [
+      {
+        type: 'paragraph',
+        text: 'Si viajas a España para empezar un curso en 2027, prepara una pequeña carpeta digital y otra copia accesible sin conexión. Tener a mano los datos de tu seguro y de tu centro puede facilitar gestiones cotidianas durante las primeras semanas.'
+      },
+      {
+        type: 'heading-2',
+        text: 'Antes de salir y al llegar'
+      },
+      {
+        type: 'list',
+        items: [
+          '<strong>Guarda el certificado y las condiciones</strong>: conserva una copia digital de la póliza, el número de asegurado y los teléfonos de asistencia.',
+          '<strong>Aprende cómo acceder a la atención</strong>: revisa la red médica, cómo pedir cita y si debes contactar primero con la aseguradora.',
+          '<strong>Prepara tu información médica</strong>: lleva recetas vigentes y un resumen de alergias o tratamientos relevantes; consulta con tu médico cómo transportar la medicación.',
+          '<strong>Comprueba las fechas y datos</strong>: verifica que tu nombre, pasaporte y periodo de cobertura coinciden con los documentos emitidos.',
+          '<strong>Confirma el calendario del centro</strong>: las fechas académicas dependen del programa. La <a href="https://www.ub.edu/mobilitat-internacional/es/estudiantes-incoming/informacion-para-los-estudiantes-de-estancia-temporal-2026-2027/plazos-y-calendario" class="text-primary hover:underline font-bold">Universidad de Barcelona</a>, por ejemplo, publica sus propios plazos y calendario de 2026-2027.'
+        ]
+      },
+      {
+        type: 'paragraph',
+        text: 'No presupongas que una cobertura incluye recetas, condiciones preexistentes o todos los centros privados: compruébalo en las condiciones de tu póliza y contacta con la compañía si tienes dudas. Para una urgencia en España puedes llamar al 112.'
+      },
+      {
+        type: 'callout',
+        text: 'Guarda el teléfono de asistencia y el número de póliza en tu móvil, pero también en una nota disponible sin internet.'
+      },
+      {
+        type: 'cta-wizard',
+        ctaBadge: 'Preparación 2027',
+        ctaTitle: '¿Aún estás eligiendo seguro para tus estudios?',
+        ctaDescription: 'Compara coberturas y revisa las condiciones aplicables a tu programa y solicitud.',
+        ctaButtonText: 'Ver opciones para estudiantes',
+        ctaLink: '/productos/seguros-salud/seguro-medico-estudiantes/'
+      }
+    ]
+  },
+  {
+    slug: 'arriving-in-spain-student-health-checklist-2027',
+    alternateSlug: 'checklist-llegada-estudiante-espana-2027',
+    title: 'Arriving in Spain to study in 2027: a health and insurance checklist',
+    category: 'salud',
+    categoryLabel: 'Health Advice',
+    readTime: '2 min read',
+    date: '28 December 2026',
+    publishDate: '2026-12-28',
+    author: {
+      name: 'Lucía Delgado',
+      role: 'Health Insurance & Visa Specialist',
+      avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=150&auto=format&fit=crop',
+      verified: true,
+      linkedIn: 'https://linkedin.com'
+    },
+    excerpt: 'Prepare your medical documents, policy details and important contacts before travelling to Spain to start your studies in 2027.',
+    featuredImage: 'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=800&auto=format&fit=crop',
+    lang: 'en',
+    sections: [
+      {
+        type: 'paragraph',
+        text: 'If you are travelling to Spain to begin a course in 2027, prepare a small digital folder and an accessible offline copy. Having your insurance and school details ready can make everyday arrangements easier during your first few weeks.'
+      },
+      {
+        type: 'heading-2',
+        text: 'Before you leave and after you arrive'
+      },
+      {
+        type: 'list',
+        items: [
+          '<strong>Save your certificate and policy terms</strong>: keep a copy of the policy, member number and assistance phone numbers.',
+          '<strong>Learn how to access care</strong>: check the medical network, how to book an appointment and whether you should contact the insurer first.',
+          '<strong>Prepare your medical information</strong>: carry current prescriptions and a summary of relevant allergies or treatment; ask your doctor how to travel with medication.',
+          '<strong>Check dates and personal details</strong>: make sure your name, passport details and coverage period match the issued documents.',
+          '<strong>Confirm your school calendar</strong>: academic dates depend on the program. The <a href="https://www.ub.edu/mobilitat-internacional/es/estudiantes-incoming/informacion-para-los-estudiantes-de-estancia-temporal-2026-2027/plazos-y-calendario" class="text-primary hover:underline font-bold">University of Barcelona</a>, for example, publishes its own 2026-2027 deadlines and calendar.'
+        ]
+      },
+      {
+        type: 'paragraph',
+        text: 'Do not assume that prescriptions, pre-existing conditions or every private medical centre are covered: check your policy terms and contact the insurer if anything is unclear. In Spain, call 112 for an emergency.'
+      },
+      {
+        type: 'callout',
+        text: 'Save the assistance number and policy number on your phone, and keep an offline copy in case you have no internet access.'
+      },
+      {
+        type: 'cta-wizard',
+        ctaBadge: 'Planning for 2027',
+        ctaTitle: 'Still choosing insurance for your studies?',
+        ctaDescription: 'Compare benefits and check the terms that apply to your program and application.',
+        ctaButtonText: 'View student options',
+        ctaLink: '/en/health-insurance-student-visa-spain/'
       }
     ]
   }
