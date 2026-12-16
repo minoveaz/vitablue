@@ -100,10 +100,14 @@ El sitio web ya es visible para Google: el motor de búsqueda lo muestra **más 
 * **Guía ES:** Seguro médico para reagrupación familiar en España (`seguro reagrupacion familiar espana`)
 * **Guía EN:** Best private health insurance Spain for expats 2026 (`best private health insurance spain expats`)
 
-#### Diciembre 2026 — "El Mes del Nómada Digital"
-* **Guía ES:** Seguro médico para nómadas digitales en España: lo que necesitas (`seguro nomada digital espana`)
-* **Guía EN:** Digital nomad visa Spain: health insurance requirements (`digital nomad visa spain insurance`)
-* **Comparativa:** ASISA vs Adeslas para la visa de nómada digital (`asisa adeslas nomada digital`)
+#### Diciembre 2026 — "Estudiar en España en 2027: del visado a la llegada"
+
+| Fecha | Artículo ES | Artículo EN | Enfoque |
+| :--- | :--- | :--- | :--- |
+| **10 dic.** | Estudiar en España en 2027: calendario para preparar visado y seguro | Study in Spain in 2027: a timeline for your visa and health insurance | Planificación de admisión, cita y cobertura |
+| **14 dic.** | Seguro médico para el visado de estudiante 2027: checklist antes de contratar | Spain student visa health insurance 2027: a checklist before you buy | Requisitos consulares y revisión de póliza |
+| **21 dic.** | Seguro de estudiante en España: cómo elegir las fechas de cobertura | Spain student health insurance: how to choose your coverage dates | Alinear curso, visado y vigencia del seguro |
+| **28 dic.** | Llegas a España para estudiar en 2027: checklist de salud y seguro | Arriving in Spain to study in 2027: a health and insurance checklist | Preparativos prácticos para la llegada |
 
 ---
 
