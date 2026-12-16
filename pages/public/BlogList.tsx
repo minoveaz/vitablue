@@ -171,17 +171,8 @@ export const BlogList: React.FC = () => {
     ];
   }, [isEnglish]);
 
-  // Featured hero post
-  const featuredPost = useMemo(() => {
-    const preferredSlug = isEnglish
-      ? 'student-visa-spain-health-insurance-requirements'
-      : 'sanitas-vs-adeslas-vs-asisa-vs-dkv-comparativa-seguros-salud';
-
-    return languagePosts.find((p) => p.slug === preferredSlug) || languagePosts[0];
-  }, [languagePosts, isEnglish]);
-
   const hasActiveFilters = selectedProfile !== 'all' || selectedTopic !== 'all' || Boolean(searchQuery.trim());
-  const isDefaultView = !hasActiveFilters && currentPage === 1;
+  const isDefaultView = !hasActiveFilters;
 
   // Filtered and sorted posts
   const filteredAndSortedPosts = useMemo(() => {
@@ -240,11 +231,13 @@ export const BlogList: React.FC = () => {
     return list;
   }, [languagePosts, selectedProfile, selectedTopic, searchQuery, sortOrder]);
 
+  const featuredPost = filteredAndSortedPosts[0] || null;
+
   // List of posts to render in current page
   const paginatedPosts = useMemo(() => {
     let postsToPaginate = filteredAndSortedPosts;
     
-    // In default first page, remove hero post from grid to avoid duplicate visual
+    // Keep the hero in sort order while avoiding duplicate cards on every page.
     if (isDefaultView && featuredPost) {
       postsToPaginate = postsToPaginate.filter((p) => p.slug !== featuredPost.slug);
     }
@@ -400,7 +393,7 @@ export const BlogList: React.FC = () => {
               )}
 
               {/* Featured Hero Article only displayed on default initial view */}
-              {isDefaultView && featuredPost && (
+              {isDefaultView && currentPage === 1 && featuredPost && (
                 <BlogFeaturedHero post={featuredPost} isEnglish={isEnglish} />
               )}
 
